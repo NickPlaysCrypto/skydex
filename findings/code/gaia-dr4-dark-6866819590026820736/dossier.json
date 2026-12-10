@@ -378,9 +378,135 @@
   "verdict": "STAGED_CANDIDATE",
   "report_sha256": "196d496006ea75d9f98d1b9b4dab9f9868a2ec20c58e6bbc7aa2c796cce6b9ef",
   "multiwavelength_context": {
-    "host_summary": "High-latitude (b = -25.0 deg, d = 992 pc) G8 main-sequence dwarf (Teff = 5413 K, logg = 4.52, R = 0.84 Rsun, L = 0.53 Lsun, A_G = 0.11, NON_VARIABLE) observed across 2.7 full orbital cycles (P = 736.0 d, e = 0.70).",
-    "photometry": "G = 15.66, BP-RP = 0.97, DR3 RUWE = 2.99, DR3 phot_bp_rp_excess_factor = 1.21 (clean); 2MASS J = 14.509, H = 14.084, Ks = 14.066 (qual=AAA, J-K = 0.44); AllWISE W1 = 13.967, W2 = 14.042 (cc=0000, W1-W2 = -0.07, no IR excess).",
-    "mass_sensitivity": "Using M1 = 0.86 Msun yields AMRF = 0.939 and M2_dark = 1.65 Msun; using Gaia DR4 ap_xp mass_flame = 0.89 Msun yields AMRF = 0.929 and M2_dark = 1.67 Msun. Both firmly exceed the Class III Shahaf+ triple-star boundary (AMRF > 0.85) and the Chandrasekhar limit (1.4 Msun), making this a clean multi-orbit eccentric neutron-star binary candidate.",
-    "triple_test": "Class III AMRF = 0.93-0.94 on an L = 0.53 Lsun G8 dwarf rules out both single main-sequence companions and equal-mass inner MS+MS binaries (two 0.84 Msun stars would emit ~0.8 Lsun > L1 and collapse the photocenter). Ground-based multi-epoch radial velocities are the decisive next step."
+    "ap_xp": {
+      "source_id": 6866819590026820736,
+      "teff_gspphot": 5413.1,
+      "logg_gspphot": 4.5217,
+      "mh_gspphot": -0.023,
+      "ag_gspphot": 0.1068,
+      "ebpminrp_gspphot": 0.0531,
+      "distance_gspphot": 1086.0,
+      "radius_gspphot": 0.8401,
+      "mass_flame": 0.8894,
+      "age_flame": 5.683,
+      "lum_flame": 0.5345
+    },
+    "ap_rvs": {
+      "rv_atm_param_star_teff": 5425.0,
+      "note": "`all_source_rvs` combines `21` transits (`G_RVS = 14.67`, low per-transit `S/N = 1.6`, `RV = -114.51 \u00b1 12.41 km/s` \u2014 high thick-disk/halo systemic velocity; `rv_assumed_sb2 = false`, `fraction_emission_lines = 0.0`, SkyMapper photometric template `logg = 4.46`, `[Fe/H] = -0.475`; note `rv_single_outlier_probability = 0.57` at low S/N = 1.58); `0` published single-transit RVs; `gaiadr4.nss_masses` reports `M2 = 1.647 (+0.257/-0.207) Msun` at `M1 = 0.862 Msun`"
+    },
+    "uv_galex": {
+      "status": "OUTSIDE_FOOTPRINT",
+      "summary": "STScI GALEX GR6/GR7 `OUTSIDE_FOOTPRINT` (`0` tiles/sources within `15'`)."
+    },
+    "optical_surveys": {
+      "ps1_dr2": {
+        "objName": "PSO J302.0061-18.8153",
+        "g": 16.128,
+        "r": 15.603,
+        "i": 15.443,
+        "z": 15.386,
+        "y": 15.367,
+        "nDetections": 86
+      },
+      "skymapper_dr4": {
+        "object_id": "296309440",
+        "u": 17.471,
+        "v": 17.345,
+        "g": 16.016,
+        "r": 15.614,
+        "i": 15.419,
+        "z": 15.373,
+        "flags": 3,
+        "class_star": 0.985
+      },
+      "tic_v82": {
+        "ID": 75062842,
+        "Tmag": 15.146,
+        "Teff": 5733.0,
+        "d_pc": 719.8,
+        "ebv": 0.104
+      },
+      "summary": "Pan-STARRS1 DR2 (`PSO J302.0061-18.8153`, `86` detections): `g=16.128, r=15.603, i=15.443, z=15.386, y=15.367`; SkyMapper DR4 (`296309440`, `class_star=0.985`, `flags=3` from neighbors): `u=17.471, v=17.345, g=16.016, r=15.614, i=15.419, z=15.373`; TIC v8.2 (`TIC 75062842`). **Field context:** `3` unrelated Gaia neighbors lie at `7.62\"` (`G=16.50`), `8.62\"` (`G=19.86`), and `9.01\"` (`G=16.42`) \u2014 well outside Gaia's optical PSF (`0` neighbors `<7.6\"`), but triggering AllWISE active deblending (`nb=2, na=1, ext_flg=1`) and requiring nearest-match 2MASS crossmatching (`20080148-1848546` at `0.28\"`, not `20080199-1848534` at `7.49\"`)."
+    },
+    "dr3_source": {
+      "source_id": 6866819590026820736,
+      "phot_g_mean_mag": 15.6392,
+      "phot_bp_mean_mag": 16.0319,
+      "phot_rp_mean_mag": 15.0764,
+      "phot_bp_rp_excess_factor": 1.212,
+      "ruwe": 2.9878,
+      "non_single_star": 0,
+      "note": "new in DR4; 0 rows in DR3 NSS"
+    },
+    "tmass": {
+      "source_id": 6866819590026820736,
+      "designation": "20080148-1848546",
+      "angular_distance": 0.281,
+      "j_m": 14.509,
+      "h_m": 14.084,
+      "ks_m": 14.066,
+      "ph_qual": "AAA",
+      "cc_flg": "000",
+      "bl_flg": "111"
+    },
+    "allwise": {
+      "source_id": 6866819590026820736,
+      "designation": "J200801.49-184854.8",
+      "angular_distance": 0.324,
+      "w1mpro": 13.967,
+      "w2mpro": 14.042,
+      "w3mpro": 12.383,
+      "ph_qual": "AAUU",
+      "cc_flags": "0000",
+      "nb": 2,
+      "na": 1,
+      "note": "`Ks - W1 = +0.099`, `W1 - W2 = -0.075`, `ext_flg = 1`, `w1rchi2 = 3.02` (active deblending with `7.62\"`/`9.01\"` neighbors; cleanly resolved by CatWISE2020 with `w1rchi2 = 0.77`, `Ks - W1 = +0.048`)"
+    },
+    "catwise": {
+      "source_id": "3013m182_b0-004887",
+      "w1mpro": 14.018,
+      "w2mpro": 14.075,
+      "cc_flags": "0000"
+    },
+    "sed_ms_triple_test": {
+      "e_bv": 0.039,
+      "a_g_mag": 0.1068,
+      "a_ks_mag": 0.0101,
+      "m_g_0": 5.568,
+      "m_ks_0": 4.073,
+      "bp_rp_0": 0.912,
+      "j_ks_0": 0.423,
+      "g_ks_0": 1.495,
+      "m2_at_flame_m1_0p89_msun": 1.67,
+      "summary": "At true orbital distance `992.0 pc` (`DM = 9.983`, `A_G = 0.107`, matching `distance_gspphot = 1086.0 pc`, `+9.5%`) using verified `0.28\"` nearest 2MASS match (`20080148-1848546`, `Ks = 14.066`): `M_G,0 = 5.568`, `M_Ks,0 = 4.073`, `(BP - RP)_0 = 0.912`, `(G - Ks)_0 = 1.495`, `(J - Ks)_0 = 0.423` \u2014 zero overluminosity (`+0.12/+0.36 mag` fainter than solar `5413 K` G8V, consistent with metal-poor `[Fe/H] = -0.475`). An equal-mass inner MS+MS binary (`2 \u00d7 0.83 Msun`) **alone** has `M_G = 5.01`, `M_Ks = 3.14` (`0.56 mag` brighter in G and `0.93 mag` brighter in Ks than the entire observed system; full triple `M_Ks = 2.65`, or `2.59` at FLAME `M1 = 0.89 Msun` \u2192 `M2 = 1.67 Msun`: observed is `+1.42` to `+1.48 mag` fainter, decisively ruling out an inner MS+MS triple)."
+    },
+    "xray_limits": {
+      "rosat_2rxs": "IN_FOOTPRINT_CLEAR (L_X < 2.35e31 erg/s at 992.0 pc)",
+      "erass1": "OUTSIDE_FOOTPRINT (Position not in DE sky; l=23.69 deg)",
+      "xmm_chandra_swift": "OUTSIDE_FOOTPRINT (0 pointed observations)",
+      "summary": "NASA HEASARC ROSAT 2RXS `IN_FOOTPRINT`: **CLEAR (0)** -> `L_X(0.1-2.4 keV) < 2.35e31 erg/s`; MPE eRASS1 (`l = 23.69\u00b0`, non-DE sky) and pointed XMM/Chandra/Swift logs (`0` obs): `OUTSIDE_FOOTPRINT`."
+    },
+    "radio_variability_limits": {
+      "summary": "NVSS 1.4 GHz & ASKAP RACS-low2/mid (`888/1368 MHz`, `IN_FOOTPRINT` verified at `30'`): **CLEAR (0)**; GALAH DR4, ATNF Pulsars, Fermi 4FGL, AAVSO VSX (`30\"`), and Gaia `NON_VARIABLE` / `vari_rotation_modulation`: **CLEAR (0)**."
+    },
+    "gamma_approx_km_s": -114.51,
+    "summary_row": {
+      "label": "multi-\u03bb",
+      "value": "Single G8V SED (+1.42 mag vs MS+MS)",
+      "dim": "[Fe/H]=-0.48 \u00b7 ROSAT+NVSS+RACS CLEAR \u00b7 GALEX outside FP"
+    },
+    "extra_data_inputs": "MAST PS1 DR2/TIC v8.2 + SkyMapper DR4 + IRSA 2MASS/AllWISE/CatWISE + NASA HEASARC + CASDA RACS + GALAH DR4",
+    "literature_note": "Checked 2026-12-10 across all 103 macrogrants/skydex findings (including multi-object body tables) and 50 recent PRs, ESA gaiadr4.bh_two_body_orbit & nss_orbital_alternative_validation_criteria_k1_a0/a23, Gaia DR3 NSS, SIMBAD, AAVSO VSX, GALAH DR4, and web/arXiv searches for Gaia ID, 2MASS, and TIC designations: CLEAR.",
+    "confidence_note": "Candidate quiescent compact companion above the Chandrasekhar limit (M2 = 1.65\u20131.67 Msun, 1\u03c3-lo 1.30 Msun, raw 1.82 Msun; AMRF = 0.939, 2.7 full orbits across Gaia DR4) orbiting a metal-poor thick-disk/halo G8V star ([Fe/H] = -0.475, RV = -114.5 km/s) whose verified optical/NIR SED rules out an inner MS+MS triple by +1.42 to +1.48 mag in Ks. Explicit caveats: moderate astrometric SNR (significance = 14.1, plx/err = 14.7, near face-on i = 157.4 \u00b1 14.2\u00b0), 3 field neighbors at 7.6\"\u20139.0\" causing AllWISE deblending (resolved in CatWISE), low-S/N Gaia RVS outlier probability 0.57, and GALEX OUTSIDE_FOOTPRINT. Candidate status retained pending ground-based RV confirmation (predicted K1 ~ 8.5 km/s, 17.1 km/s ptp).",
+    "open_questions": [
+      "Two or more high-resolution optical spectra (e.g., VLT/UVES, Magellan/MIKE, or Keck/HIRES at `Dec = -18.8\u00b0`) targeting the `2027-10-21` periastron passage (`RV` extrema `2027-10-14` & `2028-04-25`) to confirm `K1 ~ 8.5 km/s` (`17.1 km/s` ptp), tighten the inclination/mass uncertainty (`i = 157.4 \u00b1 14.2\u00b0`), verify `SB1`, and confirm `[Fe/H] ~ -0.48`.",
+      "Deep UV (Swift/UVOT or HST) and pointed X-ray (XMM/Chandra) observations since GALEX and eRASS1 DE-sky do not cover this coordinate.",
+      "Targeted radio pulsar search (MeerKAT / GBT) to test whether the `~1.65 Msun` companion is a recycled millisecond pulsar."
+    ],
+    "corrections": [
+      "2026-12-10 (v2): Upgraded with primary-archive multi-wavelength falsification audit (verified `0.28\"` nearest 2MASS `20080148-1848546` SED ruling out an inner MS+MS triple by `+1.42` to `+1.48 mag` in `Ks`, documented `3` neighbors at `7.6\"-9.0\"` causing AllWISE `nb=2/ext_flg=1` resolved cleanly by CatWISE `w1rchi2=0.77`, ROSAT/NVSS/RACS/GALAH/VSX/ATNF clear receipts, explicit `GALEX OUTSIDE_FOOTPRINT` and lower astrometric SNR / face-on `i=157\u00b114\u00b0` caveats), verified offline via standalone `reproduce.py` + upstream `check_finding.py`.",
+      "2026-12-10 (v1): Initial local staging via `astro-hunter`."
+    ]
   }
 }
