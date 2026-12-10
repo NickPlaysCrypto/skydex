@@ -422,6 +422,54 @@ if isinstance(ev, dict):
             f"K1_obs={b_rv[1]:.2f} vs K1_pred={k1_pred:.2f} km/s, chi2_const={c2_const:.1f} -> chi2_locked={c2_locked:.1f})"
         )
 
+    # Optional offline verification of pinned multi-wavelength SED & ground-based RV phase match
+    mw = report.get("multiwavelength_context")
+    if isinstance(mw, dict):
+        sed = mw.get("sed_ms_triple_test")
+        tm = mw.get("tmass")
+        if isinstance(sed, dict) and isinstance(tm, dict) and m.get("phot_g_mean_mag") is not None:
+            dist_corr = float(inf["distance_corr_pc"])
+            dm_calc = 5.0 * math.log10(dist_corr) - 5.0
+            mg0_calc = float(m["phot_g_mean_mag"]) - dm_calc - float(sed["a_g_mag"])
+            mks0_calc = float(tm["ks_m"]) - dm_calc - float(sed["a_ks_mag"])
+            assert_close("sed_M_G_0", mg0_calc, float(sed["m_g_0"]), tol=0.02)
+            assert_close("sed_M_Ks_0", mks0_calc, float(sed["m_ks_0"]), tol=0.02)
+            print(f"Multi-wavelength SED absolute magnitudes PASSED (M_G,0={mg0_calc:.3f}, M_Ks,0={mks0_calc:.3f} at d={dist_corr:.1f} pc)")
+
+        gspec = mw.get("ground_spectroscopy")
+        if isinstance(gspec, dict) and isinstance(rvs_ev, dict) and gspec.get("epochs"):
+            mjd_ref = float(gspec.get("gaia_j2017_5_mjd", 57936.375))
+            a1_km_g = (float(sa["semi_major_axis_mas"]) / float(sa["parallax_mas"])) * 149_597_870.7
+            k1_g = (2.0 * math.pi * a1_km_g * math.sin(math.radians(float(sa["inclination_deg"])))) / (
+                float(sa["period_d"]) * 86400.0 * math.sqrt(max(1e-9, 1.0 - float(sa["eccentricity"]) ** 2))
+            )
+            w_g = math.radians(float(rvs_ev["resolved_omega_deg"]))
+            gam_g = float(rvs_ev["gamma_locked_km_s"])
+            preds_g = []
+            for ep_g in gspec["epochs"]:
+                t_rel_g = float(ep_g["mjd"]) - mjd_ref
+                E_g = float(_solve_kepler_vec(np.array([(2.0 * math.pi / float(sa["period_d"])) * (t_rel_g - float(sa["t_periastron_d"]))]), float(sa["eccentricity"]))[0])
+                nu_g = 2.0 * math.atan2(
+                    math.sqrt(1.0 + float(sa["eccentricity"])) * math.sin(0.5 * E_g),
+                    math.sqrt(1.0 - float(sa["eccentricity"])) * math.cos(0.5 * E_g),
+                )
+                rv_p_g = gam_g + k1_g * (math.cos(nu_g + w_g) + float(sa["eccentricity"]) * math.cos(w_g))
+                preds_g.append(rv_p_g)
+                if ep_g.get("gaia_pred_rv_km_s") is not None:
+                    assert_close(f"ground_spec_pred_rv_{ep_g.get('obsid')}", rv_p_g, float(ep_g["gaia_pred_rv_km_s"]), tol=0.6)
+            if len(gspec["epochs"]) >= 2 and gspec.get("delta_rv_pred_km_s") is not None:
+                pred_drv = preds_g[-1] - preds_g[0]
+                obs_drv = float(gspec["epochs"][-1]["rv_km_s"]) - float(gspec["epochs"][0]["rv_km_s"])
+                err_drv = math.hypot(float(gspec["epochs"][0]["rv_err_km_s"]), float(gspec["epochs"][-1]["rv_err_km_s"]))
+                assert_close("ground_spec_delta_rv_pred", pred_drv, float(gspec["delta_rv_pred_km_s"]), tol=0.6)
+                z_drv = abs(obs_drv - pred_drv) / max(err_drv, 1e-6)
+                if z_drv > 3.0:
+                    raise AssertionError(f"Ground-based delta-RV inconsistent with Gaia orbit: obs={obs_drv:+.2f} vs pred={pred_drv:+.2f} ({z_drv:.2f} sigma)")
+                print(
+                    f"Independent {gspec.get('survey', 'ground')} RV phase check PASSED "
+                    f"(ΔRV_obs={obs_drv:+.2f}±{err_drv:.2f} vs ΔRV_pred={pred_drv:+.2f} km/s, {z_drv:.2f}σ)"
+                )
+
 print(f"Target: Gaia DR4 {m['source_id']} ({m.get('nss_table')})")
 print(f"Orbit: P = {m['period_d']:.2f} d, e = {m['eccentricity']:.3f}, a0 = {a0:.3f} mas")
 print(f"Parallax: raw = {plx:.4f} mas, zp-corrected = {plx_corr:.4f} mas (bias = {bias:+.4f} mas)")
