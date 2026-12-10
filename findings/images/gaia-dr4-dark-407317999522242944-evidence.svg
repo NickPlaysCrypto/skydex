@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 852 386" width="852" height="386" style="font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; background: #ffffff;">
+<rect x="0" y="0" width="852" height="386" fill="#ffffff"/>
+<text x="24" y="26" font-size="15" font-weight="700" fill="#0f172a">Gaia DR4 407317999522242944 — Independent Epoch Astrometry Verification</text>
+<text x="24" y="42" font-size="11" fill="#475569">5-fold leakage-free CV (94 transits, 25.0x vs 5p+scan3, chi2/dof=0.98) · 50 permutation controls (p=0.0196)</text>
+<rect x="24" y="52" width="390" height="310" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="36" y="72" font-size="12" font-weight="600" fill="#0f172a">A. Sky-Plane Photocentre Orbit</text>
+<rect x="76" y="86" width="318" height="236" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76" y1="204.0" x2="394" y2="204.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<line x1="235.0" y1="86" x2="235.0" y2="322" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<polyline points="229.9,181.0 241.2,181.7 251.8,185.0 261.1,189.9 268.7,195.7 274.9,201.8 279.9,208.1 283.9,214.3 287.1,220.2 289.5,226.0 291.4,231.6 292.7,236.8 293.6,241.9 294.1,246.6 294.2,251.2 294.1,255.5 293.7,259.5 293.0,263.4 292.2,267.0 291.1,270.4 289.8,273.6 288.4,276.5 286.9,279.3 285.2,281.9 283.3,284.3 281.4,286.4 279.3,288.4 277.2,290.2 275.0,291.9 272.6,293.3 270.2,294.6 267.8,295.7 265.2,296.6 262.7,297.3 260.0,297.8 257.3,298.2 254.6,298.4 251.8,298.4 249.0,298.2 246.2,297.9 243.4,297.4 240.5,296.7 237.6,295.8 234.7,294.7 231.9,293.4 229.0,292.0 226.1,290.3 223.3,288.5 220.5,286.4 217.7,284.2 215.0,281.7 212.3,279.0 209.7,276.1 207.2,273.0 204.8,269.6 202.4,266.0 200.3,262.1 198.2,257.9 196.4,253.5 194.8,248.8 193.5,243.8 192.4,238.5 191.8,232.9 191.6,227.0 192.1,220.7 193.2,214.2 195.3,207.4 198.7,200.6 203.5,193.9 210.3,187.9 219.2,183.3 229.9,181.0" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+<circle cx="235.0" cy="204.0" r="3.5" fill="#64748b"/>
+<circle cx="229.9" cy="181.0" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.2"/>
+<text x="82" y="100" font-size="9.5" fill="#059669">● Periastron (e=0.60)</text>
+<text x="82" y="112" font-size="9.5" fill="#64748b">● Barycenter (0, 0)</text>
+<text x="390" y="316" text-anchor="end" font-size="9" fill="#64748b">±8.79 mas</text>
+<text x="235.0" y="352" text-anchor="middle" font-size="10.5" fill="#334155">Δα* (mas, East left)</text>
+<text x="39" y="204.0" text-anchor="middle" font-size="10.5" fill="#334155" transform="rotate(-90 39 204.0)">Δδ (mas, North up)</text>
+<rect x="438" y="52" width="390" height="310" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="450" y="72" font-size="12" font-weight="600" fill="#0f172a">B. 5-Fold CV RMS &amp; Null Controls</text>
+<text x="522" y="104" text-anchor="end" font-size="10.5" fill="#334155">5p single</text>
+<rect x="530" y="92" width="216.0" height="18" rx="3" fill="#94a3b8"/>
+<text x="752.0" y="104" font-size="10" font-weight="600" fill="#0f172a">1.798 mas</text>
+<text x="522" y="134" text-anchor="end" font-size="10.5" fill="#334155">5p + scan3</text>
+<rect x="530" y="122" width="206.5" height="18" rx="3" fill="#f59e0b"/>
+<text x="742.5" y="134" font-size="10" font-weight="600" fill="#0f172a">1.719 mas</text>
+<text x="522" y="164" text-anchor="end" font-size="10.5" fill="#334155">5p + orbit</text>
+<rect x="530" y="152" width="8.3" height="18" rx="3" fill="#16a34a"/>
+<text x="544.3" y="164" font-size="10" font-weight="600" fill="#0f172a">0.069 mas</text>
+<rect x="480" y="202" width="328" height="124" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="481.0" y="228.0" width="18.5" height="98.0" fill="#94a3b8" opacity="0.85"/>
+<rect x="665.5" y="322.9" width="18.5" height="3.1" fill="#94a3b8" opacity="0.85"/>
+<rect x="686.0" y="313.8" width="18.5" height="12.2" fill="#94a3b8" opacity="0.85"/>
+<rect x="706.5" y="298.4" width="18.5" height="27.6" fill="#94a3b8" opacity="0.85"/>
+<rect x="727.0" y="313.8" width="18.5" height="12.2" fill="#94a3b8" opacity="0.85"/>
+<line x1="804.6" y1="206" x2="804.6" y2="326" stroke="#dc2626" stroke-width="2.4"/>
+<text x="799.6" y="218" text-anchor="end" font-size="10" font-weight="700" fill="#dc2626">Observed Δχ²=52523</text>
+<text x="485" y="218" font-size="9.5" fill="#475569">Null (N=50, max=5419)</text>
+<text x="644.0" y="352" text-anchor="middle" font-size="10.5" fill="#334155">log10(1 + Δχ² vs 5p+scan3)</text>
+</svg>
