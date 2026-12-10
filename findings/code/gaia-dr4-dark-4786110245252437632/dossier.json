@@ -1,0 +1,500 @@
+{
+  "epoch_evidence": {
+    "chi2_5p": 26259.254598271327,
+    "chi2_5p_orbit": 54.06883699537587,
+    "chi2_5p_scan3": 25157.287625414276,
+    "control_delta_chi2s": [
+      2303.6624,
+      3455.2733,
+      5179.5792,
+      1368.5505,
+      3030.4397,
+      5374.6915,
+      2372.6041,
+      1383.1211,
+      3081.7893,
+      3174.0596,
+      4538.4449,
+      3837.5633,
+      690.7949,
+      2824.7787,
+      815.1808,
+      3837.6187,
+      3821.7514,
+      2049.5,
+      3306.809,
+      3246.8065,
+      3315.1421,
+      4668.7235,
+      3894.9896,
+      1887.5303,
+      0.0,
+      862.9673,
+      5569.3551,
+      2683.2145,
+      1848.6658,
+      3662.2936,
+      2250.4097,
+      2767.0225,
+      1819.5915,
+      2232.159,
+      4920.2771,
+      2269.56,
+      2062.5913,
+      1709.1983,
+      3088.6431,
+      2348.1295,
+      339.8415,
+      2718.224,
+      3887.5107,
+      2306.115,
+      5290.1717,
+      1604.8266,
+      2816.9722,
+      4118.3726,
+      3551.0816,
+      2642.0381
+    ],
+    "control_max_delta_chi2": 5569.3551,
+    "control_method": "standardized_scan3_residual_permutation",
+    "control_p_value": 0.0196078431372549,
+    "control_seed": 42,
+    "data_release": "Gaia DR4",
+    "delta_chi2_vs_scan3": 25103.2187884189,
+    "epoch_csv_sha256": "a72c026e2de76cc58fbf145320ce48efcf6014892c53988351856bba95db7849",
+    "fold_assignments": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3
+    ],
+    "fold_periods_d": [
+      1612.9132,
+      1644.3385,
+      1618.7565,
+      1597.7836,
+      1620.7662
+    ],
+    "improvement_vs_5p": 18.192995633446046,
+    "improvement_vs_scan3": 19.09287056533103,
+    "n_controls": 50,
+    "n_folds": 5,
+    "n_transits": 74,
+    "reduced_chi2_orbit": 0.8720780160544495,
+    "rms_5p_mas": 1.752964591891495,
+    "rms_5p_orbit_mas": 0.096353818096281,
+    "rms_5p_scan3_mas": 1.839670977387744,
+    "solver_a": {
+      "a_thiele_innes": 1.2490330609389828,
+      "arg_periastron_deg": 238.3826866176381,
+      "b_thiele_innes": -2.144416349613409,
+      "chi2": 54.06883699537587,
+      "dof": 62,
+      "eccentricity": 0.7220365044980656,
+      "f_thiele_innes": -2.9836898223164967,
+      "g_thiele_innes": 2.5599095842170407,
+      "inclination_deg": 98.71326071037632,
+      "parallax_mas": 2.005635505362243,
+      "period_d": 1621.9150867256753,
+      "pos_ascending_node_deg": 134.04347034329948,
+      "reduced_chi2": 0.8720780160544495,
+      "rms_mas": 0.07889303464372922,
+      "semi_major_axis_mas": 4.59665638063616,
+      "solver": "varpro_powell",
+      "t_periastron_d": 167.05756994573517
+    },
+    "solver_b": {
+      "chi2": 54.068434896473306,
+      "eccentricity": 0.7222118049422059,
+      "parallax_mas": 2.005750058804753,
+      "period_d": 1621.777973886134,
+      "reduced_chi2": 0.8720715305882791,
+      "semi_major_axis_mas": 4.597638807195309,
+      "solver": "varpro_nelder_mead",
+      "t_periastron_d": 167.05572654699915
+    },
+    "solver_config": {
+      "period_max_d": 3500.0,
+      "period_min_d": 30.0,
+      "search_n_periods": 48,
+      "search_n_starts": 2
+    },
+    "source_id": 4786110245252437632,
+    "split_half_rms_first_mas": 0.07823638106443777,
+    "split_half_rms_ratio": 1.0167171144804052,
+    "split_half_rms_second_mas": 0.07954426760322458
+  },
+  "evaluated_at_utc": "2026-12-10T19:04:20Z",
+  "failing_gates": [],
+  "gates": [
+    {
+      "gate_id": "G1",
+      "metrics": {
+        "clear_sources": [
+          "Gaia DR4 bh_two_body_orbit",
+          "SIMBAD",
+          "Gaia DR3 NSS",
+          "Skydex",
+          "Zenodo",
+          "arXiv",
+          "OpenAlex"
+        ]
+      },
+      "name": "Known-Object & Novelty Gate",
+      "status": "PASS",
+      "summary": "Clear across all 7 checked novelty catalogs: Gaia DR4 bh_two_body_orbit, SIMBAD, Gaia DR3 NSS, Skydex, Zenodo, arXiv, OpenAlex"
+    },
+    {
+      "gate_id": "G2",
+      "metrics": {
+        "astro_circ_scanangle_freq_fap": -20.270998,
+        "astro_scanangle_f2": 81.68147,
+        "astro_scanangle_sig3": 2.0505507,
+        "astro_scanangle_sig35": 7.802271,
+        "bootstrap_probability": null,
+        "quality_flag": 0,
+        "spurious_class": 0,
+        "unreliable_astrometry": false
+      },
+      "name": "Spurious Scan-Angle Gate",
+      "status": "PASS",
+      "summary": "Clean astrometric flags & K35 scan-angle diagnostics (f2=81.68147, sig35=7.802271, post-K35 log10FAP=-20.270998)"
+    },
+    {
+      "gate_id": "G3",
+      "metrics": {
+        "blended": 0,
+        "bright_close_neighbors": [],
+        "duplicated_source": false,
+        "ipd_frac_multi_peak": 0.0
+      },
+      "name": "Crowding & Blend Gate",
+      "status": "PASS",
+      "summary": "No blended transits, multi-peak IPD, or bright close neighbors"
+    },
+    {
+      "gate_id": "G4",
+      "metrics": {
+        "mass_function_1sig_lo_msun": 0.5,
+        "mass_function_corr_msun": 0.5693,
+        "mass_function_raw_msun": 0.6255,
+        "mass_function_regime": "WD_COMPACT_REGIME",
+        "parallax_snr": 107.59
+      },
+      "name": "Parallax Zero-Point & Physical Bounds",
+      "status": "PASS",
+      "summary": "plx/err=107.6, f(M)=0.57 Msun [WD_COMPACT_REGIME] (raw 0.63, 1sig-lo 0.50)"
+    },
+    {
+      "gate_id": "G5",
+      "metrics": {
+        "amrf_corr": 0.9283,
+        "amrf_raw": 0.9579,
+        "p_dark": null
+      },
+      "name": "AMRF Dark-Companion Gate",
+      "status": "PASS",
+      "summary": "AMRF_corr=0.928 (raw=0.958, M1=0.71 [catalog_m1]) -> Class III dark-compact"
+    },
+    {
+      "gate_id": "G6",
+      "metrics": {
+        "improvement_vs_scan3": 19.093,
+        "n_folds": 5,
+        "reduced_chi2_orbit": 0.872,
+        "rms_5p_mas": 1.75296,
+        "rms_5p_orbit_mas": 0.09635,
+        "rms_5p_scan3_mas": 1.83967
+      },
+      "name": "Epoch CV: 5p vs 5p+scan3 vs 5p+orbit",
+      "status": "PASS",
+      "summary": "Leakage-free 5-fold CV RMS: 5p=1.753, 5p+scan3=1.840, 5p+orbit=0.096 mas (19.1x vs scan3, chi2/dof=0.87)"
+    },
+    {
+      "gate_id": "G7",
+      "metrics": {
+        "control_max_delta_chi2": 5569.36,
+        "control_method": "standardized_scan3_residual_permutation",
+        "control_p_value": 0.0196,
+        "n_controls": 50,
+        "real_delta_chi2": 25103.22,
+        "split_half_rms_ratio": 1.017
+      },
+      "name": "Negative Control & Split-Half Stability",
+      "status": "PASS",
+      "summary": "standardized_scan3_residual_permutation: p=0.020 (N=50), split-half RMS 0.078/0.080 mas (ratio 1.02)"
+    },
+    {
+      "gate_id": "G8",
+      "metrics": {
+        "epoch_source_id": 4786110245252437632,
+        "solver_a0_rel_diff": 0.00021,
+        "solver_a_period_d": 1621.9151,
+        "solver_b_period_d": 1621.778,
+        "solver_ecc_abs_diff": 0.00018,
+        "solver_period_rel_diff": 8e-05
+      },
+      "name": "Independent Solver & Catalog-Orbit Agreement",
+      "status": "PASS",
+      "summary": "Source-verified Powell (P=1621.92d, e=0.722, a0=4.597 mas) agrees with Nelder-Mead (dP=0.01%, da0=0.02%) and catalog NSS orbit"
+    }
+  ],
+  "inferred": {
+    "alt_val_m2_dark": null,
+    "alt_val_p_dark": null,
+    "amrf_1sig_lo": 0.889,
+    "amrf_corr": 0.9283,
+    "amrf_raw": 0.9579,
+    "distance_corr_pc": 481.4,
+    "distance_raw_pc": 496.8,
+    "fluxratio_nss": null,
+    "giant_ms_companion_caveat": false,
+    "gspphot_bias_flagged": false,
+    "gspphot_bias_pct": -1.89,
+    "gspphot_distance_pc": 472.3,
+    "m1_msun": 0.71167916,
+    "m1_provenance": "catalog_m1",
+    "m2_dark_1sig_lo_msun": 1.239,
+    "m2_dark_corr_msun": 1.337,
+    "m2_dark_raw_msun": 1.414,
+    "mass_function_1sig_lo_msun": 0.5,
+    "mass_function_corr_msun": 0.5693,
+    "mass_function_raw_msun": 0.6255,
+    "mass_function_regime": "WD_COMPACT_REGIME",
+    "parallax_corr_mas": 2.07713,
+    "parallax_snr": 107.59
+  },
+  "known_checks": [
+    {
+      "checked_at_utc": "2026-12-10T19:03:56Z",
+      "detail": "Not in gaiadr4.bh_two_body_orbit",
+      "matches": [],
+      "source": "Gaia DR4 bh_two_body_orbit",
+      "status": "CLEAR"
+    },
+    {
+      "checked_at_utc": "2026-12-10T19:04:04Z",
+      "detail": "No SIMBAD entries within 5.0\"",
+      "matches": [],
+      "source": "SIMBAD",
+      "status": "CLEAR"
+    },
+    {
+      "checked_at_utc": "2026-12-10T19:04:04Z",
+      "detail": "Absent from gaiadr3.nss_two_body_orbit across 1 DR4->DR3 ID(s) and 2.0\" cone",
+      "matches": [],
+      "source": "Gaia DR3 NSS",
+      "status": "CLEAR"
+    },
+    {
+      "checked_at_utc": "2026-12-10T18:54:35Z",
+      "detail": "No exact identifier or <= 60.0\" sky-cone match across 145 Skydex findings",
+      "matches": [],
+      "source": "Skydex",
+      "status": "CLEAR"
+    },
+    {
+      "checked_at_utc": "2026-12-10T19:04:04Z",
+      "detail": "0 Zenodo records matching Gaia ID(s) 4786110245252437632",
+      "matches": [],
+      "source": "Zenodo",
+      "status": "CLEAR"
+    },
+    {
+      "checked_at_utc": "2026-12-10T19:04:04Z",
+      "detail": "0 arXiv papers matching Gaia ID(s) 4786110245252437632",
+      "matches": [],
+      "source": "arXiv",
+      "status": "CLEAR"
+    },
+    {
+      "checked_at_utc": "2026-12-10T19:04:04Z",
+      "detail": "0 OpenAlex indexed works matching Gaia ID(s) 4786110245252437632",
+      "matches": [],
+      "source": "OpenAlex",
+      "status": "CLEAR"
+    }
+  ],
+  "lane": "gaia_dr4_bh",
+  "measured": {
+    "a_thiele_innes": null,
+    "arg_periastron_deg": 237.96699861998093,
+    "b_thiele_innes": null,
+    "bootstrap_probability": null,
+    "bp_rp": 1.4724417,
+    "dec_deg": -47.28403690595705,
+    "eccentricity": 0.7309085781123663,
+    "eccentricity_error": 0.018086286,
+    "f_thiele_innes": null,
+    "g_thiele_innes": null,
+    "gof": -0.41641206,
+    "inclination_deg": 98.79032744946288,
+    "logg": 4.6126,
+    "nss_table": "gaiadr4.nss_two_body_orbit",
+    "parallax_error_mas": 0.018709812,
+    "parallax_mas": 2.012983563510022,
+    "period_d": 1625.8750582682767,
+    "period_error_d": 26.846977,
+    "phot_g_mean_mag": 15.4433,
+    "pos_ascending_node_deg": 134.10465830176534,
+    "ra_deg": 75.45447905331814,
+    "sb1_companion": null,
+    "semi_major_axis_error_mas": 0.10779267,
+    "semi_major_axis_mas": 4.658532667840619,
+    "significance": 43.217525,
+    "solution_type": "Orbital",
+    "source_id": 4786110245252437632,
+    "teff_k": 4368.585,
+    "tentative_parallax_bias_mas": -0.06414500599504194,
+    "tuwe": 1.0244092
+  },
+  "notes": [
+    "Epoch astrometry fetched via ESA CDN77 (74/81 clean transits, shard=https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochAstrometryGoldenSample/data/region=8103/sector_001/EpochAstrometryGoldenSample_8103_001_002.parquet, sha256=a72c026e2de76cc5)."
+  ],
+  "source_id": 4786110245252437632,
+  "thresholds_fingerprint": "44aa0a5e70eb2afd",
+  "tier": "CLASS_III_WD_COMPACT",
+  "verdict": "STAGED_CANDIDATE",
+  "report_sha256": "d1bee8ffa185edcb440789eaabcd1e3fb76260b7a4c3290c76bc8d422de07e41",
+  "multiwavelength_context": {
+    "ap_xp": {
+      "teff_gspphot": 4368.585,
+      "logg_gspphot": 4.6126,
+      "mh_gspphot": 0.2971,
+      "ag_gspphot": 0.0464,
+      "distance_gspphot": 472.2798,
+      "radius_gspphot": 0.6895,
+      "lum_flame": 0.1510455,
+      "mass_flame": 0.70605284,
+      "age_flame": 7.8384123
+    },
+    "ap_rvs": {
+      "rv_atm_param_star_teff": 4432.6
+    },
+    "uv_galex": {
+      "summary": "`IN_FOOTPRINT CLEAR` (0 FUV/NUV detections within 3\"; rules out hot young white dwarf / active CV)."
+    },
+    "optical_surveys": {
+      "summary": "TIC `161615330` (`Tmag = 14.7083`, `Teff = 4371 K`, `d = 488.597 pc`, `contratio = None`); SkyMapper DR4 (`g=16.0749`, `r=15.4292`, `i=14.9521`, `flags=3`); Gaia DR4 spatial neighbor audit: `2` neighbors within `10\"`"
+    },
+    "tmass": {
+      "designation": "05014905-4717027",
+      "j_m": 13.746,
+      "h_m": 13.086,
+      "ks_m": 12.977,
+      "ph_qual": "AAA",
+      "cc_flg": "000"
+    },
+    "tmass_id": "2MASS J05014905-4717027",
+    "allwise": {
+      "designation": "J050149.05-471702.5",
+      "w1mpro": 12.819,
+      "w2mpro": 12.867,
+      "w3mpro": 12.889,
+      "ph_qual": "AACU",
+      "cc_flags": "0000",
+      "nb": "1",
+      "na": "0",
+      "note": "nearest-row sep=0.17\", ext_flg=0"
+    },
+    "catwise": {
+      "source_id": "0763m470_b0-000752",
+      "w1mpro": 12.787,
+      "w2mpro": 12.872,
+      "cc_flags": "0000"
+    },
+    "sed_ms_triple_test": {
+      "a_g_mag": 0.0464,
+      "a_ks_mag": 0.005,
+      "m_ks_0": 4.559,
+      "summary": "At bias-corrected orbital distance `481.4 pc` (`A_G = 0.0464 mag`, `A_Ks = 0.005 mag`): observed `M_Ks,0 = 4.559` vs single-primary model `4.432` and equal-mass inner MS+MS triple model `3.378` \u2014 observed star is `+1.18 mag` fainter than the MS+MS triple prediction (decisively ruling out a luminous main-sequence inner binary).",
+      "m_g_0": 6.984
+    },
+    "xray_limits": {
+      "summary": "Direct MPE eROSITA eRASS1 DE_SKY (`field 76138`, `exp = 298.6 s`, `UL_B = 3.38e-14 erg/cm\u00b2/s`) -> `L_X < 9.38e+29 erg/s`; ROSAT 2RXS / 4XMM / CSC / Swift 2SXPS CLEAR."
+    },
+    "radio_variability_limits": {
+      "summary": "HEASARC NVSS/SUMSS, ASKAP RACS-low2/RACS-mid, ATNF Pulsars, Fermi 4FGL CLEAR; AAVSO VSX `0` match(es) within `30\"`."
+    },
+    "literature_note": "Automated Zenodo, arXiv, OpenAlex, and live macrogrants/skydex identifier/sky-cone checks (`2026-12-10`): `CLEAR`.",
+    "summary_row_mw": {
+      "label": "multi-wavelength",
+      "value": "SED +1.18 mag vs MS+MS \u00b7 eRASS1 L_X<9.4e+29",
+      "dim": "GALEX CLEAR \u00b7 2 nb <10\""
+    },
+    "extra_data_inputs": "12-archive MW audit (eRASS1/HEASARC/GALEX/IRSA 2MASS+WISE/PS1/SkyMapper/TIC/RACS/LAMOST/VSX)",
+    "corrections": [
+      "2026-12-10 (v2): Staged with automated 12-archive primary-observatory multi-wavelength audit (`verdict=SURVIVED_PR_READY`, `prior_art=CLEAR`, SED `\u0394Ks=+1.18` mag) and Zenodo/arXiv/OpenAlex novelty receipts."
+    ]
+  }
+}
